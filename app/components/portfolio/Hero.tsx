@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion';
 
 export function Hero() {
-    const names = Array(5).fill("Hello, I'm Helmi Razali");
+    const names = Array(5).fill("Hello, I'm Helmi");
 
     return (
         <section className="min-h-screen flex items-center justify-center px-6 relative overflow-hidden">

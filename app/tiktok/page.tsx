@@ -1,4 +1,5 @@
 import { TikTokOSINT } from "../components/TikTokOSINT";
+import Link from "next/link";
 
 export default function TikTokPage() {
     return (
@@ -10,9 +11,9 @@ export default function TikTokPage() {
                     OREN<span className="text-[#ff9600]">88</span>
                 </h1>
                 <nav className="hidden sm:flex gap-6 text-sm font-bold tracking-wide uppercase">
-                    <a href="/" className="hover:text-[#ff9600] transition-colors">Home</a>
-                    <a href="#" className="hover:text-[#ff9600] transition-colors">Tools</a>
-                    <a href="#" className="hover:text-[#ff9600] transition-colors">Contact</a>
+                    <Link href="/" className="hover:text-[#ff9600] transition-colors">Home</Link>
+                    <Link href="#" className="hover:text-[#ff9600] transition-colors">Tools</Link>
+                    <Link href="#" className="hover:text-[#ff9600] transition-colors">Contact</Link>
                 </nav>
             </header>
 
